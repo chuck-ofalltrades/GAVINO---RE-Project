@@ -1,0 +1,622 @@
+:root {
+    --primary: #192F57;
+    --secondary: #4668A5;
+    --dark: #2C3333;
+    --light: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.bg--primary {
+    background: var(--primary);
+    color: var(--light);
+}
+
+/* Header */
+.header {
+    padding: 20px 0;
+    background: var(--light);
+    border-bottom: 1px solid #eee; /* subtle separation */
+}
+
+.header__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo img {
+    height: 45px; /* consistent height */
+}
+
+/* Navigation */
+.nav__links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav__links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav__links a:hover,
+.nav__links a.active {
+    color: var(--primary);
+}
+
+/* Button */
+.btn.bg--primary {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background: var(--primary);
+    color: var(--light);
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.3s ease;
+}
+
+.btn.bg--primary:hover {
+    background: var(--secondary);
+}
+
+/* Hero */
+.hero {
+    height: 80vh;
+    background: url('./IMG/home\ banner.png') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: var(--primary);
+    height: 60vh;
+}
+
+/* Properties */
+.properties {
+    background: var(--secondary);
+    padding: 80px 0;
+    color: var(--light);
+}
+
+.section__title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section__title span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.section__title h2 {
+    font-size: 32px;
+}
+
+.properties__wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.property__card {
+    background: var(--light);
+    color: var(--dark);
+}
+
+.property__card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card__body {
+    padding: 20px;
+}
+
+.card__body small {
+    color: gray;
+}
+
+/* --- REPLACE THE OLD .info WITH THIS --- */
+.property__info-list {
+    list-style: none;
+    margin: 15px 0;
+    padding: 0;
+}
+
+.property__info-list li {
+    display: flex;
+    justify-content: space-between; /* This creates the exact spacing you want */
+    font-size: 14px;
+    padding: 5px 0;
+}
+
+.property__info-list li:last-child {
+    border-bottom: none;
+}
+
+.property__info-list li strong {
+    font-weight: 600;
+}
+
+.property__info-list li span {
+    color: #666;
+}
+/* --------------------------------------- */
+
+.card__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+/* About */
+.about {
+    padding: 80px 0;
+}
+
+.about__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about__img img {
+    height: auto;
+}
+
+.about__text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.about__text p {
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Testimonials */
+.testimonials {
+    background: var(--dark);
+    color: var(--light);
+}
+
+.testimonials__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.testimonials__text span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.testimonials__text h2 {
+    margin: 20px 0;
+    font-size: 28px;
+    width: 50%;
+}
+.testimonials__text p {
+    width: 100%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.testimonials__img img {
+    display: block;
+    height: auto;
+}
+
+/* Footer */
+.footer {
+    background: var(--primary);
+    color: var(--light);
+    text-align: left; /* Changed from center to left */
+    padding: 20px 0;
+}
+
+/* Responsive */
+@media(max-width: 992px){
+    .properties__wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .about__wrapper,
+    .testimonials__wrapper {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+/* Properties Page Styles */
+.properties-list-section {
+    padding: 80px 0;
+}
+
+.property-items-container {
+    display: flex;
+    flex-direction: column;
+    gap: 100px; /* Large gap between property sections */
+    margin-top: 50px;
+}
+
+.property-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+.property-row__image {
+    flex: 1;
+}
+
+.property-row__image img {
+    width: 100%;
+    height: 400px; /* High quality height */
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.property-row__text {
+    flex: 1;
+}
+
+.property-row__text h3 {
+    font-size: 32px;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+.property-row__text small {
+    display: block;
+    color: #777;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.property-row__text p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--dark);
+    margin-bottom: 30px;
+}
+
+.continue-link {
+    text-decoration: none;
+    color: var(--secondary);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.continue-link:hover {
+    text-decoration: underline;
+}
+
+/* Tablet & Mobile Responsiveness */
+@media (max-width: 992px) {
+    .property-row {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .property-row__image img {
+        height: 300px;
+    }
+    
+    .property-items-container {
+        gap: 60px;
+    }
+}
+
+/* --- ABOUT PAGE STYLES --- */
+
+/* About Hero Section */
+.about-hero {
+    height: 75vh;
+    background: url('./IMG/about banner.png') center/cover no-repeat; /* Update filename if needed */
+    display: flex;
+    align-items: center;
+}
+
+.about-hero__content {
+    max-width: 550px; /* Constrains the text to the left side */
+}
+
+.about-hero__content h1 {
+    font-size: 42px;
+    color: var(--primary);
+    margin-bottom: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.about-hero__content p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--dark);
+    margin-bottom: 30px;
+}
+
+/* What We Offer Section */
+.offerings-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.offerings__header {
+    text-align: center;
+    max-width: 900px; /* Constrains the paragraph so it matches the image width */
+    margin: 0 auto 60px auto; /* Centers the block itself */
+}
+
+.offerings__header h2 {
+    font-size: 32px;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.offerings__header p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* Services Cards List */
+.offerings__list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.offering-card {
+    display: flex;
+    background-color: #F5F5F5; /* Light gray background matching image */
+    border-radius: 4px; /* Slight rounding of corners */
+    overflow: hidden; /* Ensures image respects the rounded corners */
+}
+
+.offering-card__img {
+    flex: 0 0 350px; /* Fixes the image width to 350px */
+}
+
+.offering-card__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.offering-card__text {
+    flex: 1;
+    padding: 40px; /* Deep padding inside the gray card */
+}
+
+.offering-card__text h3 {
+    font-size: 22px;
+    color: var(--dark);
+    margin-bottom: 15px;
+}
+
+.offering-card__text p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Mobile Responsiveness for About Page */
+@media (max-width: 992px) {
+    .offering-card {
+        flex-direction: column;
+    }
+    
+    .offering-card__img {
+        flex: auto;
+    }
+
+    .offering-card__img img {
+        height: 250px;
+    }
+
+    .about-hero__content {
+        max-width: 100%;
+        background: rgba(255, 255, 255, 0.8); /* Adds readability if image is behind text on mobile */
+        padding: 20px;
+        border-radius: 5px;
+    }
+}
+
+/* --- CONTACT PAGE STYLES --- */
+
+.contact-section {
+    padding: 80px 0;
+    background-color: #ffffff; /* Clean white background */
+}
+
+.contact-wrapper {
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+/* Left Side: Info */
+.contact-info {
+    flex: 1;
+}
+
+.contact-info .sub-title {
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #444;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.contact-info h2 {
+    font-size: 36px;
+    color: var(--dark);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.contact-info p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 40px;
+    max-width: 400px;
+}
+
+/* Contact Cards */
+.contact-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 25px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06); /* Soft drop shadow from the image */
+    max-width: 420px;
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Replace the old .contact-icon img with this */
+.contact-icon i {
+    color: #ffffff; /* Makes the icon white */
+    font-size: 20px; /* Adjusts the size of the icon */
+}
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-text small {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.contact-text strong {
+    color: var(--dark);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* Right Side: Form */
+.contact-form {
+    flex: 1.2; /* Makes the form slightly wider than the info side */
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 18px 20px;
+    border: 1px solid var(--dark);
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--secondary);
+}
+
+/* Making placeholders bold to match image */
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: var(--dark);
+    font-weight: 700;
+}
+
+.contact-form textarea {
+    height: 200px;
+    resize: none; /* Prevents user from dragging to resize */
+}
+
+.contact-form button {
+    align-self: flex-start; /* Keeps button from stretching full width */
+    padding: 15px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+
+/* Mobile Responsiveness for Contact */
+@media (max-width: 992px) {
+    .contact-wrapper {
+        flex-direction: column;
+        gap: 50px;
+    }
+    
+    .form-row {
+        flex-direction: column;
+    }
+    
+    .contact-card {
+        max-width: 100%;
+    }
+}
